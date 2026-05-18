@@ -23,4 +23,13 @@
   text-decoration: none;
   color: #141414;
   display: block;
+  border: 1px solid transparent;
+  border-radius: 4px;
+  transition: 0.2s;
+}
+
+.header-menu a:hover {
+  background: #1e1e1e;
+  color: #ffffff;
+  border-color: #1e1e1e;
 }

@@ -166,6 +166,10 @@
     font-size: 1.6rem;
   }
 
+  .footer-contato-item {
+    justify-content: center;
+  }
+
   .footer-texto {
     width: 40ch;
     margin: 0 auto;

@@ -9,7 +9,7 @@ type ClientProjectCardProps = {
 
 export function ClientProjectCard({ project }: ClientProjectCardProps) {
   return (
-    <article className="grid h-full grid-cols-1 overflow-hidden rounded-xl bg-white lg:grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)]">
+    <article className="grid h-full grid-cols-1 overflow-hidden rounded-xl border border-line bg-white lg:grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)]">
       {project.image ? (
         <Image
           {...project.image}

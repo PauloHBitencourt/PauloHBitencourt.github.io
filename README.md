@@ -4,7 +4,7 @@ Portfólio pessoal desenvolvido para apresentar meus projetos, formação e cana
 
 ## Sobre o projeto
 
-Este projeto reúne informações sobre minha trajetória como estudante de tecnologia em transição de carreira para desenvolvimento web.
+Este projeto reúne informações sobre meu trabalho como desenvolvedor Front-End e estudante de Sistemas de Informação.
 
 O portfólio apresenta:
 
@@ -25,10 +25,7 @@ Site estático completo para uma marca fictícia de bicicletas elétricas, desen
 
 ### Clínica Médica
 
-Sistema full stack para agendamento de consultas médicas, com autenticação, controle de acesso, painel administrativo e integração com APIs externas.
-
-- Repositório: <https://github.com/PauloHBitencourt/clinica-medica>
-- Aplicação: <https://clinica-medica-sable.vercel.app/login>
+Sistema full stack para agendamento de consultas médicas, com autenticação, controle de acesso, painel administrativo e integração com APIs externas. _Em desenvolvimento._
 
 ## Tecnologias
 

@@ -1,6 +1,5 @@
 import Image from 'next/image';
 import { ProjectDetails } from '@/components/project-details';
-import { ProjectHighlights } from '@/components/project-highlights';
 import { ProjectPlaceholder } from '@/components/project-placeholder';
 import type { Project } from '@/data/projects';
 
@@ -10,7 +9,7 @@ type ClientProjectCardProps = {
 
 export function ClientProjectCard({ project }: ClientProjectCardProps) {
   return (
-    <article className="grid grid-cols-1 overflow-hidden rounded-xl bg-white lg:grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)]">
+    <article className="grid h-full grid-cols-1 overflow-hidden rounded-xl bg-white lg:grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)]">
       {project.image ? (
         <Image
           {...project.image}
@@ -26,9 +25,14 @@ export function ClientProjectCard({ project }: ClientProjectCardProps) {
           colors={project.colors}
         />
       )}
-      <div className="flex flex-col justify-center gap-6 p-7 sm:p-9">
+      <div className="flex flex-col justify-center gap-4 p-7 sm:p-9">
         <ProjectDetails project={project} />
-        {project.highlights && <ProjectHighlights {...project.highlights} />}
+        {project.highlights && (
+          <p className="text-base text-muted">
+            <strong className="text-ink">{project.highlights.title}:</strong>{' '}
+            {project.highlights.items.join(', ')}
+          </p>
+        )}
       </div>
     </article>
   );

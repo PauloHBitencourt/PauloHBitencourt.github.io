@@ -80,10 +80,10 @@ export const projects: Project[] = [
     highlights: {
       title: 'Escopo planejado',
       items: [
-        'Benefícios e convênios',
-        'Notícias e eventos',
-        'Solicitação de associação',
-        'Painel administrativo',
+        'benefícios e convênios',
+        'notícias e eventos',
+        'solicitação de associação',
+        'painel administrativo',
       ],
     },
   },

@@ -33,8 +33,8 @@ export function ProjectPlaceholder({
         <Image
           {...logo}
           alt=""
-          sizes="(min-width: 640px) 192px, 96px"
-          className="mb-auto w-24 rounded-xl bg-white sm:w-48"
+          sizes="(min-width: 640px) 176px, 96px"
+          className="mb-auto w-24 rounded-xl bg-white sm:w-44"
         />
       )}
       <div>

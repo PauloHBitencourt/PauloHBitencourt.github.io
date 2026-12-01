@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import { Archivo } from 'next/font/google';
 import { Footer } from '@/components/footer';
 import { Header } from '@/components/header';
+import { siteDescription, siteTitle, siteUrl } from '@/data/site';
 import './globals.css';
 
 const archivo = Archivo({
@@ -11,9 +12,19 @@ const archivo = Archivo({
 });
 
 export const metadata: Metadata = {
-  title: 'Paulo Bitencourt - Desenvolvedor Front-End',
-  description:
-    'Portfólio de Paulo Bitencourt, desenvolvedor Front-End em Tubarão, SC. Projetos, formação e contato.',
+  metadataBase: new URL(siteUrl),
+  title: siteTitle,
+  description: siteDescription,
+  alternates: { canonical: '/' },
+  openGraph: {
+    type: 'website',
+    locale: 'pt_BR',
+    url: '/',
+    siteName: 'Paulo Bitencourt',
+    title: siteTitle,
+    description: siteDescription,
+  },
+  twitter: { card: 'summary_large_image' },
 };
 
 export default function RootLayout({

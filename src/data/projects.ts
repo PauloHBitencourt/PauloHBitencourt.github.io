@@ -99,9 +99,9 @@ export const projects: Project[] = [
     highlights: {
       title: 'O que o projeto cobre',
       items: [
-        'Autenticação JWT e acesso por perfil',
+        'Sessão com cookie HttpOnly e acesso por perfil',
         'Agendamento sem conflito de horário',
-        'APIs de CEP e previsão de chuva',
+        'Previsão de chuva pela API Open-Meteo',
       ],
     },
   },

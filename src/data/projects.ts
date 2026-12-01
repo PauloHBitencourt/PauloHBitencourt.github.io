@@ -10,14 +10,22 @@ type ProjectImage = {
   height: number;
 };
 
+export type ProjectStatus = 'No ar' | 'Em desenvolvimento' | 'Concluído';
+
+type ProjectHighlights = {
+  title: string;
+  items: string[];
+};
+
 export type Project = {
   slug: string;
   title: string;
   category: 'client' | 'personal';
-  status: string;
+  status: ProjectStatus;
+  context: string;
   description: string;
   technologies: string[];
-  highlights?: string[];
+  highlights?: ProjectHighlights;
   image?: ProjectImage;
   links?: ProjectLink[];
 };
@@ -27,7 +35,8 @@ export const projects: Project[] = [
     slug: 'christian-prudencio',
     title: 'Christian Prudêncio Fisioterapia',
     category: 'client',
-    status: 'No ar, freelancer',
+    status: 'No ar',
+    context: 'Freelancer',
     description:
       'Desenvolvi a landing page de um fisioterapeuta: componentes em React, menu e perguntas frequentes acessíveis, animações com GSAP e consentimento de cookies (LGPD).',
     technologies: ['React', 'Vite', 'GSAP'],
@@ -48,36 +57,45 @@ export const projects: Project[] = [
     slug: 'asppmt',
     title: 'ASPPMT',
     category: 'client',
-    status: 'Em desenvolvimento, cliente real',
+    status: 'Em desenvolvimento',
+    context: 'Cliente real',
     description:
-      'Desenvolvo o site e o painel administrativo da Associação dos Servidores da Prefeitura de Tubarão.',
+      'Site e painel administrativo para a Associação dos Servidores da Prefeitura de Tubarão. O planejamento e a base técnica estão prontos, e as telas são a próxima etapa.',
     technologies: ['Next.js', 'TypeScript', 'Tailwind CSS'],
-    highlights: [
-      'Benefícios e convênios',
-      'Notícias e eventos',
-      'Solicitação de associação',
-      'Painel administrativo',
-    ],
+    highlights: {
+      title: 'Escopo planejado',
+      items: [
+        'Benefícios e convênios',
+        'Notícias e eventos',
+        'Solicitação de associação',
+        'Painel administrativo',
+      ],
+    },
   },
   {
     slug: 'clinica-medica',
     title: 'Clínica Médica',
     category: 'personal',
-    status: 'Em desenvolvimento, full stack',
+    status: 'Em desenvolvimento',
+    context: 'Full stack',
     description:
       'Sistema de agendamento de consultas, do login do paciente ao painel administrativo.',
     technologies: ['Vue.js', 'TypeScript', 'Node.js', 'Express', 'MongoDB'],
-    highlights: [
-      'Autenticação JWT e acesso por perfil',
-      'Agendamento sem conflito de horário',
-      'APIs de CEP e previsão de chuva',
-    ],
+    highlights: {
+      title: 'O que o projeto cobre',
+      items: [
+        'Autenticação JWT e acesso por perfil',
+        'Agendamento sem conflito de horário',
+        'APIs de CEP e previsão de chuva',
+      ],
+    },
   },
   {
     slug: 'bikcraft',
     title: 'Bikcraft',
     category: 'personal',
-    status: 'Concluído, projeto de curso',
+    status: 'Concluído',
+    context: 'Projeto de curso',
     description:
       'Site responsivo de uma marca fictícia de bicicletas elétricas, com páginas de produtos, seguros, contato e orçamento.',
     technologies: ['HTML', 'CSS', 'JavaScript'],

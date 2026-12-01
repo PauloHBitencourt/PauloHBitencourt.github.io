@@ -24,7 +24,7 @@ export function Projects() {
         <h3 className="mt-10 mb-5 text-xl font-bold text-brand">
           Experiência com clientes reais
         </h3>
-        <ul className="grid gap-6">
+        <ul className="grid grid-cols-1 gap-12">
           {clientProjects.map((project) => (
             <li key={project.slug}>
               <ClientProjectCard project={project} />

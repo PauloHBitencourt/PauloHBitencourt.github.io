@@ -22,7 +22,7 @@ export function PersonalProjectCard({ project }: PersonalProjectCardProps) {
         <ProjectDetails project={project} />
         {project.highlights && (
           <div className="mt-6">
-            <ProjectHighlights items={project.highlights} />
+            <ProjectHighlights {...project.highlights} />
           </div>
         )}
       </div>

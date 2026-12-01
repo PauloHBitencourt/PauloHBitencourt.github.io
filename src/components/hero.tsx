@@ -25,8 +25,8 @@ export function Hero() {
         </p>
         <p className="mt-5 max-w-xl text-xl text-muted">
           Estudante de Sistemas de Informação em busca de estágio ou vaga
-          júnior. Já tenho um site no ar para cliente real e estou desenvolvendo
-          um site com painel administrativo em Next.js.
+          júnior. Já tenho um site no ar para cliente real e estou começando um
+          site com painel administrativo em Next.js.
         </p>
         <div className="mt-9 flex flex-wrap gap-3 sm:gap-4">
           <a

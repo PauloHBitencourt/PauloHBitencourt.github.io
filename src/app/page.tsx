@@ -1,16 +1,15 @@
+import { About } from '@/components/about';
 import { Hero } from '@/components/hero';
 import { Projects } from '@/components/projects';
 
-const sections = [
-  { id: 'sobre', title: 'Como eu trabalho' },
-  { id: 'formacao', title: 'Formação' },
-];
+const sections = [{ id: 'formacao', title: 'Formação' }];
 
 export default function Home() {
   return (
     <>
       <Hero />
       <Projects />
+      <About />
       {sections.map((section) => (
         <section
           key={section.id}

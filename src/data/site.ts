@@ -11,3 +11,5 @@ export const socialLinks = {
 } as const;
 
 export const resumePath = '/curriculo-paulo-bitencourt.pdf';
+
+export const email = 'bitencourt.d3v@gmail.com';

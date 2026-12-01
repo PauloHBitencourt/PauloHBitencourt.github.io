@@ -7,7 +7,7 @@ export function Education() {
       aria-labelledby="titulo-formacao"
       className="bg-surface py-24"
     >
-      <div className="container-page grid gap-x-20 gap-y-12 lg:grid-cols-[1fr_1.2fr]">
+      <div className="container-page grid items-center gap-x-20 gap-y-12 lg:grid-cols-[1fr_1.2fr]">
         <div>
           <h2
             id="titulo-formacao"

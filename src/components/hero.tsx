@@ -62,6 +62,7 @@ export function Hero() {
           height={1424}
           sizes="(min-width: 640px) 560px, 115vw"
           preload
+          fetchPriority="high"
           className="aspect-[25/28] w-full object-cover object-[50%_30%] photo-cut"
         />
         <BrandMark className="absolute top-0 left-0 w-[22%]" />

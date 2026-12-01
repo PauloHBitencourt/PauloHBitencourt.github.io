@@ -71,7 +71,6 @@ export const projects: Project[] = [
       'Autenticação JWT e acesso por perfil',
       'Agendamento sem conflito de horário',
       'APIs de CEP e previsão de chuva',
-      'Testes automatizados',
     ],
   },
   {

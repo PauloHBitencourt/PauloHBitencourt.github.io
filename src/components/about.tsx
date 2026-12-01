@@ -5,7 +5,7 @@ export function About() {
     <section
       id="sobre"
       aria-labelledby="titulo-sobre"
-      className="container-page grid gap-x-20 gap-y-14 py-24 lg:grid-cols-[1.2fr_1fr]"
+      className="container-page grid gap-x-20 gap-y-14 py-16 md:py-24 lg:grid-cols-[1.2fr_1fr]"
     >
       <div>
         <h2 id="titulo-sobre" className="text-4xl heading-display sm:text-5xl">
@@ -32,7 +32,7 @@ export function About() {
         <h3 className="text-xl font-bold text-brand">Tecnologias</h3>
         <dl className="mt-2 divide-y divide-line">
           {technologyGroups.map((group) => (
-            <div key={group.title} className="py-4">
+            <div key={group.title} className="py-4 max-md:last:pb-0">
               <dt className="font-bold">{group.title}</dt>
               <dd className="mt-1 text-muted">{group.items.join(', ')}</dd>
             </div>

@@ -1,39 +1,22 @@
+import { StatusBadge } from '@/components/status-badge';
 import type { Project } from '@/data/projects';
 
 type ProjectDetailsProps = {
   project: Project;
-  tone?: 'light' | 'dark';
 };
 
-const tones = {
-  light: {
-    status: 'text-brand',
-    description: 'text-muted',
-    technologies: 'text-subtle',
-    link: 'text-brand hover:text-brand-dark',
-  },
-  dark: {
-    status: 'text-lime',
-    description: 'text-brand-soft',
-    technologies: 'text-brand-soft',
-    link: 'text-lime hover:text-white',
-  },
-};
-
-export function ProjectDetails({
-  project,
-  tone = 'light',
-}: ProjectDetailsProps) {
-  const colors = tones[tone];
-
+export function ProjectDetails({ project }: ProjectDetailsProps) {
   return (
     <div className="flex flex-col gap-3">
-      <p className={`text-base font-bold ${colors.status}`}>{project.status}</p>
+      <p className="flex flex-wrap items-center gap-x-3 gap-y-2 text-base">
+        <StatusBadge status={project.status} />
+        <span className="text-subtle">{project.context}</span>
+      </p>
       <h4 className="text-2xl leading-tight font-extrabold sm:text-[1.75rem]">
         {project.title}
       </h4>
-      <p className={colors.description}>{project.description}</p>
-      <p className={`text-base ${colors.technologies}`}>
+      <p className="text-muted">{project.description}</p>
+      <p className="text-base text-subtle">
         <span className="sr-only">Tecnologias: </span>
         {project.technologies.join(', ')}
       </p>
@@ -43,7 +26,7 @@ export function ProjectDetails({
             <li key={link.href}>
               <a
                 href={link.href}
-                className={`inline-block py-2 underline underline-offset-4 ${colors.link}`}
+                className="inline-block py-2 text-brand underline underline-offset-4 hover:text-brand-dark"
               >
                 {link.label}
                 <span className="sr-only">: {project.title}</span>

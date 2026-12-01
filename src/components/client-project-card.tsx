@@ -1,6 +1,6 @@
 import Image from 'next/image';
 import { ProjectDetails } from '@/components/project-details';
-import { ProjectHighlights } from '@/components/project-highlights';
+import { ProjectPlaceholder } from '@/components/project-placeholder';
 import type { Project } from '@/data/projects';
 
 type ClientProjectCardProps = {
@@ -8,28 +8,32 @@ type ClientProjectCardProps = {
 };
 
 export function ClientProjectCard({ project }: ClientProjectCardProps) {
-  if (project.image) {
-    return (
-      <article className="grid overflow-hidden rounded-xl bg-white lg:grid-cols-[1.3fr_1fr]">
+  return (
+    <article className="grid h-full grid-cols-1 overflow-hidden rounded-xl border border-line bg-white lg:grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)]">
+      {project.image ? (
         <Image
           {...project.image}
           alt={project.image.alt}
           sizes="(min-width: 1024px) 660px, 100vw"
           className="aspect-[8/5] h-full w-full object-cover object-left-top"
         />
-        <div className="flex items-center p-7 sm:p-9">
-          <ProjectDetails project={project} />
-        </div>
-      </article>
-    );
-  }
-
-  return (
-    <article className="on-dark grid gap-x-16 gap-y-8 rounded-xl bg-brand-dark p-7 text-white sm:p-12 lg:grid-cols-[1.3fr_1fr]">
-      <ProjectDetails project={project} tone="dark" />
-      {project.highlights && (
-        <ProjectHighlights items={project.highlights} tone="dark" />
+      ) : (
+        <ProjectPlaceholder
+          title={project.title}
+          status={project.status}
+          logo={project.logo}
+          colors={project.colors}
+        />
       )}
+      <div className="flex flex-col justify-center gap-4 p-7 sm:p-9">
+        <ProjectDetails project={project} />
+        {project.highlights && (
+          <p className="text-base text-muted">
+            <strong className="text-ink">{project.highlights.title}:</strong>{' '}
+            {project.highlights.items.join(', ')}
+          </p>
+        )}
+      </div>
     </article>
   );
 }

@@ -12,7 +12,7 @@ export function Projects() {
     <section
       id="projetos"
       aria-labelledby="titulo-projetos"
-      className="bg-surface py-24"
+      className="bg-surface py-16 md:py-24"
     >
       <div className="container-page">
         <h2
@@ -24,7 +24,7 @@ export function Projects() {
         <h3 className="mt-10 mb-5 text-xl font-bold text-brand">
           Experiência com clientes reais
         </h3>
-        <ul className="grid gap-6">
+        <ul className="grid grid-cols-1 gap-12 lg:auto-rows-fr">
           {clientProjects.map((project) => (
             <li key={project.slug}>
               <ClientProjectCard project={project} />

@@ -9,7 +9,7 @@ type PersonalProjectCardProps = {
 
 export function PersonalProjectCard({ project }: PersonalProjectCardProps) {
   return (
-    <article className="h-full overflow-hidden rounded-xl bg-white">
+    <article className="h-full overflow-hidden rounded-xl border border-line bg-white">
       {project.image && (
         <Image
           {...project.image}
@@ -22,7 +22,7 @@ export function PersonalProjectCard({ project }: PersonalProjectCardProps) {
         <ProjectDetails project={project} />
         {project.highlights && (
           <div className="mt-6">
-            <ProjectHighlights items={project.highlights} />
+            <ProjectHighlights {...project.highlights} />
           </div>
         )}
       </div>

@@ -11,12 +11,12 @@ export function Hero() {
   return (
     <section
       aria-labelledby="titulo-abertura"
-      className="container-page grid items-center gap-14 pt-10 pb-24 lg:grid-cols-[1fr_30rem]"
+      className="container-page grid items-center gap-14 pt-10 pb-24 lg:grid-cols-[minmax(0,1fr)_minmax(0,30rem)]"
     >
       <div>
         <h1
           id="titulo-abertura"
-          className="text-4xl heading-display sm:text-6xl"
+          className="text-[clamp(1.75rem,9.5vw,2.25rem)] heading-display sm:text-6xl lg:text-5xl xl:text-6xl"
         >
           Desenvolvedor Front-End
         </h1>

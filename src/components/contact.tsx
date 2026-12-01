@@ -5,7 +5,7 @@ export function Contact() {
     <section
       id="contato"
       aria-labelledby="titulo-contato"
-      className="on-dark bg-brand-dark py-24 text-white"
+      className="on-dark bg-brand-dark py-16 text-white md:py-24"
     >
       <div className="container-page">
         <h2

@@ -5,7 +5,7 @@ export function Education() {
     <section
       id="formacao"
       aria-labelledby="titulo-formacao"
-      className="bg-surface py-24"
+      className="bg-surface py-16 md:py-24"
     >
       <div className="container-page grid gap-x-20 gap-y-12 lg:grid-cols-[1fr_1.2fr]">
         <div>
@@ -47,7 +47,7 @@ export function Education() {
             <h3 className="text-xl font-bold text-brand">Idiomas</h3>
             <ul className="mt-2 divide-y divide-line">
               {languages.map((language) => (
-                <li key={language.title} className="py-4">
+                <li key={language.title} className="py-4 max-md:last:pb-0">
                   <strong>{language.title}</strong>
                   <span className="block text-muted">{language.level}</span>
                 </li>

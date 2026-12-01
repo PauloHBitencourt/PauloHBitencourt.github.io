@@ -11,7 +11,7 @@ export function Hero() {
   return (
     <section
       aria-labelledby="titulo-abertura"
-      className="container-page grid items-center gap-14 pt-10 pb-24 lg:grid-cols-[minmax(0,1fr)_minmax(0,30rem)]"
+      className="container-page grid items-center gap-14 pt-10 pb-16 md:pb-24 lg:grid-cols-[minmax(0,1fr)_minmax(0,30rem)]"
     >
       <div>
         <h1

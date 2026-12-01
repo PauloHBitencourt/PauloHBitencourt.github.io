@@ -12,7 +12,7 @@ export function Projects() {
     <section
       id="projetos"
       aria-labelledby="titulo-projetos"
-      className="bg-surface py-24"
+      className="bg-surface py-16 md:py-24"
     >
       <div className="container-page">
         <h2

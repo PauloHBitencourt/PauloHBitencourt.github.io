@@ -19,7 +19,11 @@ export function ClientProjectCard({ project }: ClientProjectCardProps) {
           className="aspect-[8/5] h-full w-full object-cover object-left-top"
         />
       ) : (
-        <ProjectPlaceholder title={project.title} status={project.status} />
+        <ProjectPlaceholder
+          title={project.title}
+          status={project.status}
+          colors={project.colors}
+        />
       )}
       <div className="flex flex-col justify-center gap-6 p-7 sm:p-9">
         <ProjectDetails project={project} />

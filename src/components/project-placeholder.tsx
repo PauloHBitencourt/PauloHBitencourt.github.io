@@ -1,21 +1,34 @@
-import { BrandMark } from '@/components/brand-mark';
+import type { ProjectColors, ProjectStatus } from '@/data/projects';
 
 type ProjectPlaceholderProps = {
   title: string;
-  status: string;
+  status: ProjectStatus;
+  colors?: ProjectColors;
 };
 
-export function ProjectPlaceholder({ title, status }: ProjectPlaceholderProps) {
+const defaultColors: ProjectColors = {
+  background: '#0e2e20',
+  accent: '#ccf235',
+};
+
+export function ProjectPlaceholder({
+  title,
+  status,
+  colors = defaultColors,
+}: ProjectPlaceholderProps) {
   return (
     <div
       aria-hidden="true"
-      className="flex aspect-[8/5] h-full w-full flex-col justify-between bg-brand-dark p-7 text-white sm:p-12 lg:aspect-auto"
+      className="flex aspect-[8/5] h-full w-full flex-col justify-end p-7 text-white sm:p-12 lg:aspect-auto"
+      style={{ backgroundColor: colors.background }}
     >
-      <BrandMark className="w-12 sm:w-20" />
-      <div>
-        <p className="text-4xl heading-display sm:text-6xl">{title}</p>
-        <p className="mt-2 text-lg font-semibold text-lime">{status}</p>
-      </div>
+      <p className="text-4xl heading-display sm:text-6xl">{title}</p>
+      <p
+        className="mt-2 text-lg font-semibold"
+        style={{ color: colors.accent }}
+      >
+        {status}
+      </p>
     </div>
   );
 }

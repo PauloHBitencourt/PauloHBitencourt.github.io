@@ -1,3 +1,5 @@
+import { Hero } from '@/components/hero';
+
 const sections = [
   { id: 'projetos', title: 'Projetos' },
   { id: 'sobre', title: 'Como eu trabalho' },
@@ -7,14 +9,7 @@ const sections = [
 export default function Home() {
   return (
     <>
-      <section className="container-page py-16">
-        <h1 className="text-4xl heading-display sm:text-6xl">
-          Desenvolvedor Front-End
-        </h1>
-        <p className="mt-4 text-xl font-semibold text-brand">
-          React, Next.js e TypeScript
-        </p>
-      </section>
+      <Hero />
       {sections.map((section) => (
         <section
           key={section.id}

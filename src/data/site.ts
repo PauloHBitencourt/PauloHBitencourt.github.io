@@ -9,3 +9,5 @@ export const socialLinks = {
   linkedin: 'https://www.linkedin.com/in/paulohbitencourt/',
   github: 'https://github.com/PauloHBitencourt',
 } as const;
+
+export const resumePath = '/curriculo-paulo-bitencourt.pdf';

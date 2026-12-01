@@ -1,0 +1,72 @@
+import Image from 'next/image';
+import { BrandMark } from '@/components/brand-mark';
+import { resumePath, socialLinks } from '@/data/site';
+
+const buttonClass =
+  'inline-block rounded-md border-2 border-brand px-5 py-3 sm:px-6 font-bold transition-colors';
+const textLinkClass =
+  'inline-block py-2 font-semibold text-brand underline underline-offset-4 hover:text-brand-dark';
+
+export function Hero() {
+  return (
+    <section
+      aria-labelledby="titulo-abertura"
+      className="container-page grid items-center gap-14 pt-10 pb-16 md:pb-24 lg:grid-cols-[minmax(0,1fr)_minmax(0,30rem)]"
+    >
+      <div>
+        <h1
+          id="titulo-abertura"
+          className="text-[clamp(1.75rem,9.5vw,2.25rem)] heading-display sm:text-6xl lg:text-5xl xl:text-6xl"
+        >
+          Desenvolvedor Front-End
+        </h1>
+        <p className="mt-5 text-xl font-semibold text-brand">
+          React, Next.js e TypeScript
+        </p>
+        <p className="mt-5 max-w-xl text-xl text-muted">
+          Estudante de Sistemas de Informação em busca de estágio ou vaga
+          júnior. Já tenho um site no ar para cliente real e estou começando um
+          site com painel administrativo em Next.js.
+        </p>
+        <div className="mt-9 flex flex-wrap gap-3 sm:gap-4">
+          <a
+            href={socialLinks.linkedin}
+            className={`${buttonClass} bg-brand text-white hover:border-brand-dark hover:bg-brand-dark`}
+          >
+            Ver LinkedIn
+          </a>
+          <a
+            href="#projetos"
+            className={`${buttonClass} text-brand hover:bg-surface`}
+          >
+            Ver projetos
+          </a>
+        </div>
+        <p className="mt-6 text-base text-subtle">
+          Tubarão, SC. Veja também meu{' '}
+          <a href={socialLinks.github} className={textLinkClass}>
+            GitHub
+          </a>{' '}
+          ou{' '}
+          <a href={resumePath} download className={textLinkClass}>
+            baixe o currículo
+          </a>
+          .
+        </p>
+      </div>
+      <div className="relative max-w-120">
+        <Image
+          src="/images/perfil.jpg"
+          alt="Paulo Bitencourt, de camiseta verde, com leve sorriso"
+          width={1600}
+          height={1424}
+          sizes="(min-width: 640px) 560px, 115vw"
+          preload
+          fetchPriority="high"
+          className="aspect-[25/28] w-full object-cover object-[50%_30%] photo-cut"
+        />
+        <BrandMark className="absolute top-0 left-0 w-[22%]" />
+      </div>
+    </section>
+  );
+}

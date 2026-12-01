@@ -10,7 +10,7 @@ type ClientProjectCardProps = {
 
 export function ClientProjectCard({ project }: ClientProjectCardProps) {
   return (
-    <article className="grid overflow-hidden rounded-xl bg-white lg:grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)]">
+    <article className="grid grid-cols-1 overflow-hidden rounded-xl bg-white lg:grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)]">
       {project.image ? (
         <Image
           {...project.image}
@@ -22,6 +22,7 @@ export function ClientProjectCard({ project }: ClientProjectCardProps) {
         <ProjectPlaceholder
           title={project.title}
           status={project.status}
+          logo={project.logo}
           colors={project.colors}
         />
       )}

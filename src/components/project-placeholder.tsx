@@ -1,8 +1,14 @@
-import type { ProjectColors, ProjectStatus } from '@/data/projects';
+import Image from 'next/image';
+import type {
+  ProjectColors,
+  ProjectLogo,
+  ProjectStatus,
+} from '@/data/projects';
 
 type ProjectPlaceholderProps = {
   title: string;
   status: ProjectStatus;
+  logo?: ProjectLogo;
   colors?: ProjectColors;
 };
 
@@ -14,21 +20,32 @@ const defaultColors: ProjectColors = {
 export function ProjectPlaceholder({
   title,
   status,
+  logo,
   colors = defaultColors,
 }: ProjectPlaceholderProps) {
   return (
     <div
       aria-hidden="true"
-      className="flex aspect-[8/5] h-full w-full flex-col justify-end p-7 text-white sm:p-12 lg:aspect-auto"
+      className="flex aspect-[8/5] w-full flex-col justify-end gap-5 p-7 text-white sm:gap-8 sm:p-12 lg:aspect-auto"
       style={{ backgroundColor: colors.background }}
     >
-      <p className="text-4xl heading-display sm:text-6xl">{title}</p>
-      <p
-        className="mt-2 text-lg font-semibold"
-        style={{ color: colors.accent }}
-      >
-        {status}
-      </p>
+      {logo && (
+        <Image
+          {...logo}
+          alt=""
+          sizes="(min-width: 640px) 192px, 96px"
+          className="mb-auto w-24 rounded-xl bg-white sm:w-48"
+        />
+      )}
+      <div>
+        <p className="text-4xl heading-display sm:text-6xl">{title}</p>
+        <p
+          className="mt-2 text-lg font-semibold"
+          style={{ color: colors.accent }}
+        >
+          {status}
+        </p>
+      </div>
     </div>
   );
 }

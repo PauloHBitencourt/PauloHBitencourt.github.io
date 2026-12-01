@@ -10,6 +10,8 @@ type ProjectImage = {
   height: number;
 };
 
+export type ProjectLogo = Omit<ProjectImage, 'alt'>;
+
 export type ProjectColors = {
   background: string;
   accent: string;
@@ -32,6 +34,7 @@ export type Project = {
   technologies: string[];
   highlights?: ProjectHighlights;
   image?: ProjectImage;
+  logo?: ProjectLogo;
   colors?: ProjectColors;
   links?: ProjectLink[];
 };
@@ -68,6 +71,11 @@ export const projects: Project[] = [
     description:
       'Site e painel administrativo para a Associação dos Servidores da Prefeitura de Tubarão. O planejamento e a base técnica estão prontos, e as telas são a próxima etapa.',
     technologies: ['Next.js', 'TypeScript', 'Tailwind CSS'],
+    logo: {
+      src: '/images/projects/asppmt-logo.jpg',
+      width: 461,
+      height: 461,
+    },
     colors: { background: '#004cac', accent: '#a0d7dc' },
     highlights: {
       title: 'Escopo planejado',

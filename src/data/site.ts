@@ -8,7 +8,7 @@ export const siteDescription =
 export const location = 'Tubarão, SC';
 
 export const availability =
-  'Presencial ou híbrido em Florianópolis e região e no sul de SC, ou remoto';
+  'Presencial ou híbrido em Florianópolis e região e no sul de SC, ou remoto';
 
 export const mainStack = [
   'React',

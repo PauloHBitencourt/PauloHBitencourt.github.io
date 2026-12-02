@@ -5,6 +5,15 @@ export const siteTitle = 'Paulo Bitencourt | Desenvolvedor de Software';
 export const siteDescription =
   'Portfólio de Paulo Bitencourt, desenvolvedor de software com React, Next.js, TypeScript e Node.js em Tubarão, SC. Em busca de estágio ou vaga júnior.';
 
+export const mainStack = [
+  'React',
+  'Next.js',
+  'TypeScript',
+  'Node.js',
+  'APIs REST',
+  'MongoDB',
+];
+
 export const navItems = [
   { label: 'Projetos', href: '#projetos' },
   { label: 'Sobre', href: '#sobre' },

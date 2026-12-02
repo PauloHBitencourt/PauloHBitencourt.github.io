@@ -1,6 +1,6 @@
 import Image from 'next/image';
 import { BrandMark } from '@/components/brand-mark';
-import { resumePath, socialLinks } from '@/data/site';
+import { mainStack, resumePath, socialLinks } from '@/data/site';
 
 const buttonClass =
   'inline-block rounded-md border-2 border-brand px-5 py-3 sm:px-6 font-bold transition-colors';
@@ -21,7 +21,17 @@ export function Hero() {
           Desenvolvedor de Software
         </h1>
         <p className="mt-5 text-xl font-semibold text-brand">
-          React, Next.js e TypeScript
+          {mainStack.map((technology, index) => (
+            <span key={technology}>
+              {index > 0 && (
+                <>
+                  <span aria-hidden="true">&nbsp;· </span>
+                  <span className="sr-only">, </span>
+                </>
+              )}
+              <span className="whitespace-nowrap">{technology}</span>
+            </span>
+          ))}
         </p>
         <p className="mt-5 max-w-xl text-xl text-muted">
           Estudante de Sistemas de Informação em busca de estágio ou vaga

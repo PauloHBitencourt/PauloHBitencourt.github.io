@@ -19,7 +19,7 @@ export const technologyGroups: TechnologyGroup[] = [
   },
   {
     title: 'Back-end',
-    items: ['Node.js', 'Express', 'MongoDB'],
+    items: ['Node.js', 'Express', 'APIs REST', 'MongoDB'],
   },
   {
     title: 'Ferramentas',

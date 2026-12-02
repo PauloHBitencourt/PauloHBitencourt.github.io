@@ -18,7 +18,7 @@ export function Hero() {
           id="titulo-abertura"
           className="text-[clamp(1.75rem,9.5vw,2.25rem)] heading-display sm:text-6xl lg:text-5xl xl:text-6xl"
         >
-          Desenvolvedor Front-End
+          Desenvolvedor de Software
         </h1>
         <p className="mt-5 text-xl font-semibold text-brand">
           React, Next.js e TypeScript

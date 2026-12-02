@@ -1,6 +1,6 @@
 # Portfólio de Paulo Bitencourt
 
-Portfólio de Paulo Bitencourt, desenvolvedor Front-End com React, Next.js e TypeScript. Estudante de Sistemas de Informação em Tubarão, SC, em busca de estágio ou vaga júnior.
+Portfólio de Paulo Bitencourt, desenvolvedor de software com React, Next.js, TypeScript e Node.js. Estudante de Sistemas de Informação em Tubarão, SC, em busca de estágio ou vaga júnior.
 
 **Site:** <https://paulob.vercel.app/>
 

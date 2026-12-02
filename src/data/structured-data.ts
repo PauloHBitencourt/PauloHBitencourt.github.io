@@ -10,7 +10,7 @@ export const structuredData = {
   mainEntity: {
     '@type': 'Person',
     name: 'Paulo Bitencourt',
-    jobTitle: 'Desenvolvedor Front-End',
+    jobTitle: 'Desenvolvedor de Software',
     description: siteDescription,
     url: siteUrl,
     image: `${siteUrl}/images/perfil.jpg`,
@@ -37,7 +37,7 @@ export const structuredData = {
     knowsLanguage: ['Português', ...languages.map(({ title }) => title)],
     seeks: {
       '@type': 'Demand',
-      name: 'Estágio ou vaga júnior em desenvolvimento Front-End',
+      name: 'Estágio ou vaga júnior em TI e desenvolvimento de software',
     },
   },
 };

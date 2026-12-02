@@ -1,3 +1,4 @@
+import { ExternalLink } from '@/components/external-link';
 import { Logo } from '@/components/logo';
 import { socialLinks } from '@/data/site';
 
@@ -15,12 +16,12 @@ export function Footer() {
           <ul className="flex flex-wrap gap-x-7 text-base font-semibold">
             {links.map((link) => (
               <li key={link.href}>
-                <a
+                <ExternalLink
                   href={link.href}
                   className="inline-block py-2.5 underline underline-offset-4 hover:text-lime"
                 >
                   {link.label}
-                </a>
+                </ExternalLink>
               </li>
             ))}
           </ul>

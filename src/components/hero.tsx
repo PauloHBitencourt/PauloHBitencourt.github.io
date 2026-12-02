@@ -1,5 +1,6 @@
 import Image from 'next/image';
 import { BrandMark } from '@/components/brand-mark';
+import { ExternalLink } from '@/components/external-link';
 import { mainStack, resumePath, socialLinks } from '@/data/site';
 
 const buttonClass =
@@ -39,12 +40,12 @@ export function Hero() {
           ensinaram a entender o problema antes de escrever código.
         </p>
         <div className="mt-9 flex flex-wrap gap-3 sm:gap-4">
-          <a
+          <ExternalLink
             href={socialLinks.linkedin}
             className={`${buttonClass} bg-brand text-white hover:border-brand-dark hover:bg-brand-dark`}
           >
             Ver LinkedIn
-          </a>
+          </ExternalLink>
           <a
             href="#projetos"
             className={`${buttonClass} text-brand hover:bg-surface`}
@@ -54,9 +55,9 @@ export function Hero() {
         </div>
         <p className="mt-6 text-base text-subtle">
           Tubarão, SC. Veja também meu{' '}
-          <a href={socialLinks.github} className={textLinkClass}>
+          <ExternalLink href={socialLinks.github} className={textLinkClass}>
             GitHub
-          </a>{' '}
+          </ExternalLink>{' '}
           ou{' '}
           <a href={resumePath} download className={textLinkClass}>
             baixe o currículo

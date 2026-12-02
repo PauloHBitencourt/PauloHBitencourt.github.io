@@ -1,3 +1,4 @@
+import { ExternalLink } from '@/components/external-link';
 import { StatusBadge } from '@/components/status-badge';
 import type { Project } from '@/data/projects';
 
@@ -24,13 +25,13 @@ export function ProjectDetails({ project }: ProjectDetailsProps) {
         <ul className="flex flex-wrap gap-x-6 font-bold">
           {project.links.map((link) => (
             <li key={link.href}>
-              <a
+              <ExternalLink
                 href={link.href}
                 className="inline-block py-2 text-brand underline underline-offset-4 hover:text-brand-dark"
               >
                 {link.label}
                 <span className="sr-only">: {project.title}</span>
-              </a>
+              </ExternalLink>
             </li>
           ))}
         </ul>

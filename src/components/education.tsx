@@ -1,4 +1,4 @@
-import { courses, degree, languages } from '@/data/education';
+import { courses, degrees, languages } from '@/data/education';
 
 export function Education() {
   return (
@@ -15,12 +15,21 @@ export function Education() {
           >
             Formação
           </h2>
-          <h3 className="mt-6 text-2xl leading-tight font-bold">
-            {degree.title}
-          </h3>
-          <p className="mt-1.5 text-muted">
-            {degree.school}, {degree.status}
-          </p>
+          <ul className="mt-6 grid gap-6">
+            {degrees.map((degree) => (
+              <li key={degree.title}>
+                <h3 className="text-2xl leading-tight font-bold">
+                  {degree.title}
+                </h3>
+                <p className="mt-1.5 text-muted">
+                  {degree.school}, {degree.status}
+                </p>
+                {degree.details && (
+                  <p className="text-base text-subtle">{degree.details}</p>
+                )}
+              </li>
+            ))}
+          </ul>
         </div>
         <div className="grid gap-10">
           <div>

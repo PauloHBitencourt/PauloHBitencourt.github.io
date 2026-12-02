@@ -13,6 +13,10 @@ export function About() {
         </h2>
         <div className="mt-6 grid max-w-xl gap-4 text-muted">
           <p>
+            Busco estágio ou vaga júnior em TI, em um time onde eu possa
+            entregar desde o começo e continuar aprendendo.
+          </p>
+          <p>
             Com clientes reais, pratico o que um time também pede: ouvir,
             perguntar antes de supor, explicar escolhas técnicas sem complicar e
             mostrar o andamento.

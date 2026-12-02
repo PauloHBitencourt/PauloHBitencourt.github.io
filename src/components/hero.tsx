@@ -1,13 +1,7 @@
 import Image from 'next/image';
 import { BrandMark } from '@/components/brand-mark';
 import { ExternalLink } from '@/components/external-link';
-import {
-  availability,
-  location,
-  mainStack,
-  resumePath,
-  socialLinks,
-} from '@/data/site';
+import { availability, mainStack, resumePath, socialLinks } from '@/data/site';
 
 const buttonClass =
   'inline-block rounded-md border-2 border-brand px-5 py-3 sm:px-6 font-bold transition-colors';
@@ -59,12 +53,7 @@ export function Hero() {
             Ver projetos
           </a>
         </div>
-        <p className="mt-6 text-base font-semibold text-ink">
-          {location}
-          <span aria-hidden="true">&nbsp;· </span>
-          <span className="sr-only">. </span>
-          {availability}
-        </p>
+        <p className="mt-6 text-base font-semibold text-ink">{availability}</p>
         <p className="mt-1 text-base text-subtle">
           Veja também meu{' '}
           <ExternalLink href={socialLinks.github} className={textLinkClass}>

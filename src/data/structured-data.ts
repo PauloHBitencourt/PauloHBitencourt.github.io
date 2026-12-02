@@ -1,6 +1,14 @@
-import { courses, degree, languages } from '@/data/education';
+import { courses, degrees, languages, type Degree } from '@/data/education';
 import { email, siteDescription, siteUrl, socialLinks } from '@/data/site';
 import { technologyGroups } from '@/data/technologies';
+
+function toOrganization(degree: Degree) {
+  return {
+    '@type': 'EducationalOrganization',
+    name: degree.school,
+    description: `${degree.title}, ${degree.status}`,
+  };
+}
 
 export const structuredData = {
   '@context': 'https://schema.org',
@@ -10,7 +18,7 @@ export const structuredData = {
   mainEntity: {
     '@type': 'Person',
     name: 'Paulo Bitencourt',
-    jobTitle: 'Desenvolvedor Front-End',
+    jobTitle: 'Desenvolvedor de Software',
     description: siteDescription,
     url: siteUrl,
     image: `${siteUrl}/images/perfil.jpg`,
@@ -22,11 +30,12 @@ export const structuredData = {
       addressRegion: 'SC',
       addressCountry: 'BR',
     },
-    affiliation: {
-      '@type': 'CollegeOrUniversity',
-      name: degree.school,
-      description: `${degree.title}, ${degree.status}`,
-    },
+    affiliation: degrees
+      .filter((degree) => degree.status === 'cursando')
+      .map(toOrganization),
+    alumniOf: degrees
+      .filter((degree) => degree.status === 'concluído')
+      .map(toOrganization),
     hasCredential: courses.map((course) => ({
       '@type': 'EducationalOccupationalCredential',
       name: course.title,
@@ -37,7 +46,7 @@ export const structuredData = {
     knowsLanguage: ['Português', ...languages.map(({ title }) => title)],
     seeks: {
       '@type': 'Demand',
-      name: 'Estágio ou vaga júnior em desenvolvimento Front-End',
+      name: 'Estágio ou vaga júnior em TI e desenvolvimento de software',
     },
   },
 };

@@ -1,6 +1,7 @@
 import Image from 'next/image';
 import { BrandMark } from '@/components/brand-mark';
-import { resumePath, socialLinks } from '@/data/site';
+import { ExternalLink } from '@/components/external-link';
+import { availability, mainStack, resumePath, socialLinks } from '@/data/site';
 
 const buttonClass =
   'inline-block rounded-md border-2 border-brand px-5 py-3 sm:px-6 font-bold transition-colors';
@@ -18,23 +19,33 @@ export function Hero() {
           id="titulo-abertura"
           className="text-[clamp(1.75rem,9.5vw,2.25rem)] heading-display sm:text-6xl lg:text-5xl xl:text-6xl"
         >
-          Desenvolvedor Front-End
+          Desenvolvedor de Software
         </h1>
         <p className="mt-5 text-xl font-semibold text-brand">
-          React, Next.js e TypeScript
+          {mainStack.map((technology, index) => (
+            <span key={technology}>
+              {index > 0 && (
+                <>
+                  <span aria-hidden="true">&nbsp;· </span>
+                  <span className="sr-only">, </span>
+                </>
+              )}
+              <span className="whitespace-nowrap">{technology}</span>
+            </span>
+          ))}
         </p>
         <p className="mt-5 max-w-xl text-xl text-muted">
-          Estudante de Sistemas de Informação em busca de estágio ou vaga
-          júnior. Já tenho um site no ar para cliente real e estou começando um
-          site com painel administrativo em Next.js.
+          Crio aplicações web acessíveis e responsivas, com código tipado e
+          fácil de revisar. Já tenho experiência com clientes reais, que me
+          ensinaram a entender o problema antes de escrever código.
         </p>
         <div className="mt-9 flex flex-wrap gap-3 sm:gap-4">
-          <a
+          <ExternalLink
             href={socialLinks.linkedin}
             className={`${buttonClass} bg-brand text-white hover:border-brand-dark hover:bg-brand-dark`}
           >
             Ver LinkedIn
-          </a>
+          </ExternalLink>
           <a
             href="#projetos"
             className={`${buttonClass} text-brand hover:bg-surface`}
@@ -42,11 +53,12 @@ export function Hero() {
             Ver projetos
           </a>
         </div>
-        <p className="mt-6 text-base text-subtle">
-          Tubarão, SC. Veja também meu{' '}
-          <a href={socialLinks.github} className={textLinkClass}>
+        <p className="mt-6 text-base font-semibold text-ink">{availability}</p>
+        <p className="mt-1 text-base text-subtle">
+          Veja também meu{' '}
+          <ExternalLink href={socialLinks.github} className={textLinkClass}>
             GitHub
-          </a>{' '}
+          </ExternalLink>{' '}
           ou{' '}
           <a href={resumePath} download className={textLinkClass}>
             baixe o currículo

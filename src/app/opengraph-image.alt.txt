@@ -1,1 +1,1 @@
-Paulo Bitencourt, desenvolvedor Front-End. React, Next.js e TypeScript. Em busca de estágio ou vaga júnior.
+Paulo Bitencourt, desenvolvedor de software. React, Next.js, TypeScript, Node.js, APIs REST e MongoDB. Em busca de estágio ou vaga júnior.
